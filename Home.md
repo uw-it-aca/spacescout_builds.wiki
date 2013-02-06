@@ -2,6 +2,7 @@ Welcome to the spacescout_builds wiki!
 
 Quick installation:
 
+    git clone git://github.com/abztrakt/spacescout_builds.git
     sudo pip install virtualenv
     sudo pip install pexpect
     sudo pip install fabric
