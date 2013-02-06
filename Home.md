@@ -2,6 +2,7 @@ Welcome to the spacescout_builds wiki!
 
 Quick installation:
 
+    sudo pip install virtualenv
     sudo pip install pexpect
     sudo pip install fabric
     cd spacescout_builds
