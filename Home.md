@@ -13,3 +13,9 @@ On linux, deploy_dev may be able to install nodejs and lessc for you, but if not
 On mac, install the nodejs binary package, and then run
 
     npm install -g less
+
+To run the SpaceScout REST server (for dev/test work - not production):
+
+    cd server_proj
+    source bin/activate
+    python manage.py  runserver 0.0.0.0:8010
