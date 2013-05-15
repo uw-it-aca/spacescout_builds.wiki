@@ -13,3 +13,5 @@ On linux, deploy_dev may be able to install nodejs and lessc for you, but if not
 On mac, install the nodejs binary package, and then run
 
     npm install -g less
+
+## The above is out of date. Try looking [here](https://github.com/abztrakt/spacescout_builds/wiki/Spacescout-Dev-Installation) for a more up to date installation guide.
