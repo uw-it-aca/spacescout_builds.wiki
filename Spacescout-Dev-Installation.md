@@ -9,7 +9,7 @@ This is our recommended installation for developers who wish to contribute to Sp
 * python-dev (for ubuntu) / x-code (for os x)
 * pip or easy_install (preferably pip)
 * virtualenv (try pip install or easy_install to get)
-* lessc (node-less)
+* lessc (node-less (try 'npm install -g less' for mac))
 
 ## Step-by-Step (after all of the prereqs have been installed)
 
