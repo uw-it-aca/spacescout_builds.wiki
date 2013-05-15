@@ -80,4 +80,46 @@ This is our recommended installation for developers who wish to contribute to Sp
    $ cd ..
    ```
 
-8. 
+8. Set up the databases for each app. (Set up a username and password you will remember when using 'syncdb'. Don't worry if 'migrate' fails or throws an 'unknown command' error.).
+
+   ```
+   $ cd server_proj
+   $ source bin/activate
+   (server_proj)$ python manage.py syncdb
+   (server_proj)$ python manage.py migrate
+   (server_proj)$ deactivate
+   $ cd ../admin_proj
+   $ source bin/activate
+   (admin_proj)$ python manage.py syncdb
+   (admin_proj)$ python manage.py migrate
+   (admin_proj)$ deactivate
+   $ cd ../web_proj
+   $ source bin/activate
+   (web_proj)$ python manage.py syncdb
+   (web_proj)$ python manage.py migrate
+   (web_proj)$ deactivate
+   $ cd ..
+   ```
+
+9. Almost done! The last step is to run all of them on separate ports so that you can navigate to them in your browser. You will need to open up three different tabs or use a screen session (if you are familiar with it).
+
+   * Server Tab
+   ```
+   $ cd spacescout/server_proj
+   $ source bin/activate
+   (server_proj)$ python manage.py runserver localhost:8000
+   ```
+
+   * Web Tab
+   ```
+   $ cd spacescout/web_proj
+   $ source bin/activate
+   (web_proj)$ python manage.py runserver localhost:8001
+   ```
+
+   * Admin Tab
+   ```
+   $ cd spacescout/admin_proj
+   $ source bin/activate
+   (admin_proj)$ python manage.py runserver localhost:8002
+   ```
