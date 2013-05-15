@@ -3,13 +3,13 @@
 This is our recommended installation for developers who wish to contribute to SpotSeeker or adapt it for their own purposes. The use of virtualenv is optional, but helps to keep your system Python installation tidy. 
 
 ## Prerequisites
-*python 2.5 or greater
-*vim
-*git
-*python-dev (for ubuntu) / x-code (for os x)
-*pip or easy_install (preferably pip)
-*virtualenv (try pip install or easy_install to get)
-*lessc (node-less)
+* python 2.5 or greater
+* vim
+* git
+* python-dev (for ubuntu) / x-code (for os x)
+* pip or easy_install (preferably pip)
+* virtualenv (try pip install or easy_install to get)
+* lessc (node-less)
 
 ## Step-by-Step (after all of the prereqs have been installed)
 
