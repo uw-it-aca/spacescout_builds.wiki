@@ -4,7 +4,6 @@ This is our recommended installation for developers who wish to contribute to Sp
 
 ## Prerequisites
 * python 2.5 or greater
-* vim
 * git
 * python-dev (for ubuntu) / x-code (for os x)
 * pip or easy_install (preferably pip)
