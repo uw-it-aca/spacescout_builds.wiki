@@ -1,20 +1,5 @@
 Welcome to the spacescout_builds wiki!
 
-Quick installation:
+The spacescout_builds repository contains project settings and other extra files used when setting up a full SpaceScout™ stack for development. Eventually this method of setup will be deprecated in favor of something a little more automated.
 
-    git clone git://github.com/abztrakt/spacescout_builds.git
-    sudo pip install virtualenv
-    sudo pip install pexpect
-    sudo pip install fabric
-    cd spacescout_builds
-    fab deploy_dev
-
-On linux, deploy_dev may be able to install nodejs and lessc for you, but if not, you may need to build node from source.
-On mac, install the nodejs binary package, and then run
-
-    npm install -g less
-
-
-
-
-The above is out of date. Try looking [here](https://github.com/abztrakt/spacescout_builds/wiki/Spacescout-Dev-Installation) for a more up to date installation guide.
+Developer installation instructions for most unix-based operating systems are [here](Spacescout-Dev-Installation).
