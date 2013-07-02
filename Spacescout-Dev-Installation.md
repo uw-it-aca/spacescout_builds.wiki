@@ -8,7 +8,7 @@ This is our recommended installation for developers who wish to contribute to Sp
 * python-dev (for ubuntu) / x-code (for os x)
 * pip or easy_install (preferably pip)
 * virtualenv (try pip install or easy_install to get)
-* lessc (node-less (try 'npm install -g less' for mac))
+* lessc (node-less (try 'npm install -g less' for mac)(try 'apt-get install lessc' for ubuntu)
 
 ## Step-by-Step (after all of the prereqs have been installed)
 
@@ -100,7 +100,21 @@ This is our recommended installation for developers who wish to contribute to Sp
    $ cd ..
    ```
 
-9. Almost done! The last step is to run all of them on separate ports so that you can navigate to them in your browser. You will need to open up three different tabs or use a screen session (if you are familiar with it).
+9. Now you need to specify where your server is running for your web and admin apps.
+
+   ```
+   $ vim web_proj/web_proj/local_settings.py
+   ```
+   Find the line that says "SS_WEB_SERVER_HOST = "http://127.0.0.1:8000"" and change it to SS_WEB_SERVER_HOST = "http://localhost:8000"
+
+   ```
+   $ vim admin_proj/admin_proj/local_settings.py
+   ```
+   Find the line that says "SS_WEB_SERVER_HOST = "http://127.0.0.1:8000"" and change it to SS_WEB_SERVER_HOST = "http://localhost:8000"
+
+   * Now, this means that you will always need to run your server_proj on port 8000.
+
+10. Almost done! The last step is to run all of them on separate ports so that you can navigate to them in your browser. You will need to open up three different tabs or use a screen session (if you are familiar with it).
 
    * Server Tab
    ```
@@ -123,4 +137,4 @@ This is our recommended installation for developers who wish to contribute to Sp
    (admin_proj)$ python manage.py runserver localhost:8002
    ```
 
-10. Yay. Now if you go to localhost:8001 and localhost:8002 in your browser, you should have a fresh dev installation of Spacescout!
+11. Yay. Now if you go to localhost:8001 and localhost:8002 in your browser, you should have a fresh dev installation of Spacescout!
