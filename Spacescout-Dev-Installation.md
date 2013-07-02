@@ -112,7 +112,14 @@ This is our recommended installation for developers who wish to contribute to Sp
    ```
    Find the line that says "SS_WEB_SERVER_HOST = "http://127.0.0.1:8000"" and change it to SS_WEB_SERVER_HOST = "http://localhost:8000"
 
-   * Now, this means that you will always need to run your server_proj on port 8000.
+   Now, this means that you will always need to run your server_proj on port 8000.
+
+10. Uncomment the form validation in the server app.
+
+   ```
+   $ vim server_proj/server_proj/local_settings.py
+   ```
+   Find the two lines for UW_SPOT_FORM_VALIDATION and uncomment them.
 
 10. Almost done! The last step is to run all of them on separate ports so that you can navigate to them in your browser. You will need to open up three different tabs or use a screen session (if you are familiar with it).
 
