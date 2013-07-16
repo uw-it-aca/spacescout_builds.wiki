@@ -145,3 +145,24 @@ This is our recommended installation for developers who wish to contribute to Sp
    ```
 
 11. Yay. Now if you go to localhost:8001 and localhost:8002 in your browser, you should have a fresh dev installation of Spacescout!
+
+
+
+SPACE_TABLE_KEYS = { 
+    "FIXED": (
+        "id",
+        "name",
+    ),  
+    "SCROLLABLE": (
+        "type",
+        "capacity",
+        "manager",
+        "last_modified",
+        "display_access_restrictions",
+        "uri",
+        "available_hours",
+        "etag",
+        "location",
+        "organization"
+    )   
+}
