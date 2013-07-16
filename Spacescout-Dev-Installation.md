@@ -38,7 +38,7 @@ This is our recommended installation for developers who wish to contribute to Sp
    $ cd ..
    ```
 
-4. Set up the virtualenv sand boxes for each app.
+4. In spacescout_builds, set up the virtualenv sand boxes for each app.
 
    ```
    $ virtualenv --no-site-packages server_proj
@@ -46,7 +46,7 @@ This is our recommended installation for developers who wish to contribute to Sp
    $ virtualenv --no-site-packages admin_proj
    ```
 
-5. Copy the local_settings.py config files into each app.
+5. In spacescout_builds, copy the local_settings.py config files into each app.
 
    ```
    $ cp configs/dev/admin_local_settings.py admin_proj/admin_proj/local_settings.py
@@ -54,7 +54,7 @@ This is our recommended installation for developers who wish to contribute to Sp
    $ cp configs/dev/server_local_settings.py server_proj/server_proj/local_settings.py
    ```
 
-6. Rename the sample.wsgi.py files.
+6. From spacescout_builds, rename the sample.wsgi.py files.
 
    ```
    $ mv web_proj/web_proj/sample.wsgi.py web_proj/web_proj/wsgi.py
@@ -79,7 +79,7 @@ This is our recommended installation for developers who wish to contribute to Sp
    $ cd ..
    ```
 
-8. Set up the databases for each app. (Set up a username and password you will remember when using 'syncdb'. Don't worry if 'migrate' fails or throws an 'unknown command' error.).
+8. Set up the databases for each app. (Set up a username and password you will remember when using 'syncdb'. If 'migrate' fails or throws an 'unknown command' error for admin_proj or web_proj, just ignore it. This is expected.).
 
    ```
    $ cd server_proj
@@ -121,48 +121,27 @@ This is our recommended installation for developers who wish to contribute to Sp
    ```
    Find the two lines for UW_SPOT_FORM_VALIDATION and uncomment them.
 
-10. Almost done! The last step is to run all of them on separate ports so that you can navigate to them in your browser. You will need to open up three different tabs or use a screen session (if you are familiar with it).
+11. Almost done! The last step is to run all of them on separate ports so that you can navigate to them in your browser. You will need to open up three different tabs or use a screen session (if you are familiar with it).
 
    * Server Tab
    ```
-   $ cd spacescout/server_proj
+   $ cd spacescout/spacescout_builds/server_proj
    $ source bin/activate
    (server_proj)$ python manage.py runserver localhost:8000
    ```
 
    * Web Tab
    ```
-   $ cd spacescout/web_proj
+   $ cd spacescout/spacescout_builds/web_proj
    $ source bin/activate
    (web_proj)$ python manage.py runserver localhost:8001
    ```
 
    * Admin Tab
    ```
-   $ cd spacescout/admin_proj
+   $ cd spacescout/spacescout_builds/admin_proj
    $ source bin/activate
    (admin_proj)$ python manage.py runserver localhost:8002
    ```
 
-11. Yay. Now if you go to localhost:8001 and localhost:8002 in your browser, you should have a fresh dev installation of Spacescout!
-
-
-
-SPACE_TABLE_KEYS = { 
-    "FIXED": (
-        "id",
-        "name",
-    ),  
-    "SCROLLABLE": (
-        "type",
-        "capacity",
-        "manager",
-        "last_modified",
-        "display_access_restrictions",
-        "uri",
-        "available_hours",
-        "etag",
-        "location",
-        "organization"
-    )   
-}
+12. Yay. Now if you go to localhost:8001 and localhost:8002 in your browser, you should have a fresh dev installation of Spacescout!
