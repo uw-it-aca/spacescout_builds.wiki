@@ -22,7 +22,7 @@ This is our recommended installation for developers who wish to contribute to Sp
 2. Clone the spacescout_builds repository and cd into it.
 
    ```
-   $ git clone https://github.com/abztrakt/spacescout_builds.git
+   $ git clone https://github.com/uw-it-aca/spacescout_builds.git
    $ cd spacescout_builds
    ```
 
@@ -30,11 +30,11 @@ This is our recommended installation for developers who wish to contribute to Sp
 
    ```
    $ cd server_proj
-   $ git clone https://github.com/abztrakt/spotseeker_server.git
+   $ git clone https://github.com/uw-it-aca/spotseeker_server.git
    $ cd ../web_proj
-   $ git clone https://github.com/abztrakt/spacescout_web.git
+   $ git clone https://github.com/uw-it-aca/spacescout_web.git
    $ cd ../admin_proj
-   $ git clone https://github.com/abztrakt/spacescout_admin.git
+   $ git clone https://github.com/uw-it-aca/spacescout_admin.git
    $ cd ..
    ```
 
