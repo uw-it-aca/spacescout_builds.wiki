@@ -75,7 +75,7 @@ This is our recommended installation for developers who wish to contribute to Sp
    (admin_proj)$ deactivate
    $ cd ../web_proj
    $ source bin/activate
-   (web_proj)$ pip install -r spacescout_web/requirements.txt
+   (web_proj)$ pip install -r spacescout_web/requirements-oracle.txt
    (web_proj)$ deactivate
    $ cd ..
    ```
