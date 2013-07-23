@@ -7,7 +7,7 @@ This is our recommended installation for developers who wish to contribute to Sp
 * git
 * python-dev (for ubuntu) / x-code (for os x)
 * pip (try easy_install pip if you don't have pip)
-* virtualenv (try pip install)
+* virtualenv (try pip install virtualenv)
 * lessc (node-less (try 'npm install -g less' for mac)(try 'apt-get install lessc' for ubuntu))
    * if you don't have npm on your mac, you can download homebrew, then do brew install npm
 
