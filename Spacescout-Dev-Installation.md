@@ -120,7 +120,7 @@ This is our recommended installation for developers who wish to contribute to Sp
    ```
    $ vim server_proj/server_proj/local_settings.py
    ```
-   Find the two lines for UW_SPOT_FORM_VALIDATION and uncomment them.
+   Find the two lines for SPOTSEEKER_SPOT_FORM and SPOTSEEKER_SPOTEXTENDEDINFO_FORM and uncomment them.
 
 11. Almost done! The last step is to run all of them on separate ports so that you can navigate to them in your browser. You will need to open up three different tabs or use a screen session (if you are familiar with it).
 
