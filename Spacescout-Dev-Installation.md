@@ -66,7 +66,7 @@ This is our recommended installation for developers who wish to contribute to Sp
    ```
    $ cd server_proj
    $ source bin/activate
-   (server_proj)$ pip install -r spotseeker_server/requirements.txt
+   (server_proj)$ pip install -r spotseeker_server/requirements/requirements.txt
    (server_proj)$ deactivate
    $ cd ../admin_proj
    $ source bin/activate
