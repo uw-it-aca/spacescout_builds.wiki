@@ -6,9 +6,10 @@ This is our recommended installation for developers who wish to contribute to Sp
 * python 2.5 or greater
 * git
 * python-dev (for ubuntu) / x-code (for os x)
-* pip or easy_install (preferably pip)
-* virtualenv (try pip install or easy_install to get)
-* lessc (node-less (try 'npm install -g less' for mac)(try 'apt-get install lessc' for ubuntu)
+* pip (try easy_install pip if you don't have pip)
+* virtualenv (try pip install)
+* lessc (node-less (try 'npm install -g less' for mac)(try 'apt-get install lessc' for ubuntu))
+   * if you don't have npm on your mac, you can download homebrew, then do brew install npm
 
 ## Step-by-Step (after all of the prereqs have been installed)
 
