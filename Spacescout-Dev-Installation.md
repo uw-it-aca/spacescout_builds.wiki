@@ -87,6 +87,7 @@ This is our recommended installation for developers who wish to contribute to Sp
    $ source bin/activate
    (server_proj)$ python manage.py syncdb
    (server_proj)$ python manage.py migrate
+   (server_proj)$ python manage.py loaddata fixtures/uw_spottypes.json
    (server_proj)$ deactivate
    $ cd ../admin_proj
    $ source bin/activate
