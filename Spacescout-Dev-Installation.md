@@ -58,8 +58,8 @@ This is our recommended installation for developers who wish to contribute to Sp
 6. From spacescout_builds, rename the sample.wsgi.py files.
 
    ```
-   $ mv web_proj/web_proj/sample.wsgi.py web_proj/web_proj/wsgi.py
-   $ mv server_proj/server_proj/sample.wsgi.py server_proj/server_proj/wsgi.py
+   $ cp web_proj/web_proj/sample.wsgi.py web_proj/web_proj/wsgi.py
+   $ cp server_proj/server_proj/sample.wsgi.py server_proj/server_proj/wsgi.py
    ```
 
 7. Go into each app and install everything in the requirements.txt
