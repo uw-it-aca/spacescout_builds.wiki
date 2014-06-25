@@ -149,4 +149,4 @@ This is our recommended installation for developers who wish to contribute to Sp
 
 12. Yay. Now if you go to localhost:8001 and localhost:8002 in your browser, you should have a fresh dev installation of Spacescout!
 
-Note: If you want to access server admin via the web you need to run the server by REMOTE_USER=<yourusernamehere> manage.py runserver localhost:8000
+Note: If you want to access server admin via the web you need to run the server by REMOTE_USER=yourusernamehere manage.py runserver localhost:8000
