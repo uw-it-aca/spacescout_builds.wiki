@@ -103,8 +103,11 @@ This is our recommended installation for developers who wish to contribute to Sp
    cd ..
    ```
    **Note: If on a Mac and you see an error regarding PIL use these two commands to install PIL:
+
            xcode-select --install
+
            pip install PIL --allow-external PIL --allow-unverified PIL
+
 9. Now you need to specify where your server is running for your web and admin apps.
 
    ```
