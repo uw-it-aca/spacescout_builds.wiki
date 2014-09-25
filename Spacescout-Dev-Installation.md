@@ -77,6 +77,19 @@ This is our recommended installation for developers who wish to contribute to Sp
    vim server_proj/server_proj/local_settings.py
    ```
    Find the two lines for SPOTSEEKER_SPOT_FORM and SPOTSEEKER_SPOTEXTENDEDINFO_FORM and uncomment them.
+   
+8. Make sure you set the SECRET_KEY in each local_settings.py file:
+
+	```
+	# Make this unique, and don't share it with anybody
+	SECRET_KEY = '<some long random string of chars here>'
+	```
+	Here's a python snippet that will generate one for you:
+	```
+	import random
+	print "".join([random.choice("abcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*(-_=+)") for i in range(50)])
+	```
+	
 8. From spacescout_builds, rename the sample.wsgi.py files.
 
    ```
