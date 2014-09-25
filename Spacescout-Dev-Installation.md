@@ -114,6 +114,11 @@ This is our recommended installation for developers who wish to contribute to Sp
    deactivate
    cd ..
    ```
+   **Note: If on a Mac and you see an error regarding PIL use these two commands to install PIL:
+
+           xcode-select --install
+
+           pip install PIL --allow-external PIL --allow-unverified PIL
 
 10. Set up the databases for each app. (Set up a username and password you will remember when using 'syncdb'. If 'migrate' fails or throws an 'unknown command' error for admin_proj or web_proj, just ignore it. This is expected.).
 
@@ -135,11 +140,6 @@ This is our recommended installation for developers who wish to contribute to Sp
    deactivate
    cd ..
    ```
-   **Note: If on a Mac and you see an error regarding PIL use these two commands to install PIL:
-
-           xcode-select --install
-
-           pip install PIL --allow-external PIL --allow-unverified PIL
 
 11. Almost done! The last step is to run all of them on separate ports so that you can navigate to them in your browser. You will need to open up three different tabs or use a screen session (if you are familiar with it).
 
