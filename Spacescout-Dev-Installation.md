@@ -132,7 +132,6 @@ This is our recommended installation for developers who wish to contribute to Sp
    cd ../web_proj
    source bin/activate
    python manage.py syncdb
-   python manage.py migrate
    deactivate
    cd ..
    ```
