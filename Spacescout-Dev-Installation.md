@@ -57,14 +57,34 @@ This is our recommended installation for developers who wish to contribute to Sp
    cp configs/dev/server_local_settings.py server_proj/server_proj/local_settings.py
    ```
 
-6. From spacescout_builds, rename the sample.wsgi.py files.
+6. Now you need to specify where your server is running for your web and admin apps.
+
+   ```
+   vim web_proj/web_proj/local_settings.py
+   ```
+   Find the line that says "SS_WEB_SERVER_HOST = "http://127.0.0.1:8000"" and change it to SS_WEB_SERVER_HOST = "http://localhost:8000"
+
+   ```
+   vim admin_proj/admin_proj/local_settings.py
+   ```
+   Find the line that says "SS_WEB_SERVER_HOST = "http://127.0.0.1:8000"" and change it to SS_WEB_SERVER_HOST = "http://localhost:8000"
+
+   Now, this means that you will always need to run your server_proj on port 8000.
+
+7. Uncomment the form validation in the server app.
+
+   ```
+   vim server_proj/server_proj/local_settings.py
+   ```
+   Find the two lines for SPOTSEEKER_SPOT_FORM and SPOTSEEKER_SPOTEXTENDEDINFO_FORM and uncomment them.
+8. From spacescout_builds, rename the sample.wsgi.py files.
 
    ```
    cp web_proj/web_proj/sample.wsgi.py web_proj/web_proj/wsgi.py
    cp server_proj/server_proj/sample.wsgi.py server_proj/server_proj/wsgi.py
    ```
 
-7. Go into each app and install everything in the requirements.txt
+9. Go into each app and install everything in the requirements.txt
 
    ```
    cd server_proj
@@ -82,7 +102,7 @@ This is our recommended installation for developers who wish to contribute to Sp
    cd ..
    ```
 
-8. Set up the databases for each app. (Set up a username and password you will remember when using 'syncdb'. If 'migrate' fails or throws an 'unknown command' error for admin_proj or web_proj, just ignore it. This is expected.).
+10. Set up the databases for each app. (Set up a username and password you will remember when using 'syncdb'. If 'migrate' fails or throws an 'unknown command' error for admin_proj or web_proj, just ignore it. This is expected.).
 
    ```
    cd server_proj
@@ -108,27 +128,6 @@ This is our recommended installation for developers who wish to contribute to Sp
            xcode-select --install
 
            pip install PIL --allow-external PIL --allow-unverified PIL
-
-9. Now you need to specify where your server is running for your web and admin apps.
-
-   ```
-   vim web_proj/web_proj/local_settings.py
-   ```
-   Find the line that says "SS_WEB_SERVER_HOST = "http://127.0.0.1:8000"" and change it to SS_WEB_SERVER_HOST = "http://localhost:8000"
-
-   ```
-   vim admin_proj/admin_proj/local_settings.py
-   ```
-   Find the line that says "SS_WEB_SERVER_HOST = "http://127.0.0.1:8000"" and change it to SS_WEB_SERVER_HOST = "http://localhost:8000"
-
-   Now, this means that you will always need to run your server_proj on port 8000.
-
-10. Uncomment the form validation in the server app.
-
-   ```
-   vim server_proj/server_proj/local_settings.py
-   ```
-   Find the two lines for SPOTSEEKER_SPOT_FORM and SPOTSEEKER_SPOTEXTENDEDINFO_FORM and uncomment them.
 
 11. Almost done! The last step is to run all of them on separate ports so that you can navigate to them in your browser. You will need to open up three different tabs or use a screen session (if you are familiar with it).
 
