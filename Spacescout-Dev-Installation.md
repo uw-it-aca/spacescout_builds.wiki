@@ -10,8 +10,8 @@ This is our recommended installation for developers who wish to contribute to Sp
 * virtualenv (try pip install virtualenv)
 * apt-get install libldap2-dev
 * apt-get install nodejs
-* lessc (node-less (try 'npm install -g less' for mac)(try 'apt-get install lessc' for ubuntu))
-   * if you don't have npm on your mac, you can download homebrew, then do brew install npm
+* lessc (npm install -g less')
+   * if you don't have npm, consider using nodeenv!
 
 ## Step-by-Step (after all of the prereqs have been installed)
 
