@@ -110,7 +110,7 @@ This is our recommended installation for developers who wish to contribute to Sp
    deactivate
    cd ../web_proj
    source bin/activate
-   pip install -r spacescout_web/requirements.txt
+   pip install -r spacescout_web/base-requirements.txt
    deactivate
    cd ..
    ```
