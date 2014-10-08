@@ -8,7 +8,7 @@ This is our recommended installation for developers who wish to contribute to Sp
 * python-dev (for ubuntu) / x-code (for os x)
 * pip (try easy_install pip if you don't have pip)
 * virtualenv (try pip install virtualenv)
-* apt-get install libldap2-dev
+* apt-get install libldap2-dev, libssl-dev, libsasl2-dev
 * apt-get install nodejs
 * lessc (npm install -g less')
    * if you don't have npm, consider using nodeenv!
