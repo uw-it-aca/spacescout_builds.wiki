@@ -1,3 +1,5 @@
+This way of getting up and running is no longer supported. If you're just looking to quickly try it out, take a look athttps://github.com/uw-it-aca/scout-vagrant.
+
 # Installation for Developers
 
 This is our recommended installation for developers who wish to contribute to SpotSeeker or adapt it for their own purposes. The use of virtualenv is optional, but helps to keep your system Python installation tidy. 
